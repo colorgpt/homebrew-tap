@@ -1,0 +1,23 @@
+# ColorGPT's Homebrew tap
+
+```bash
+brew install colorgpt/tap/keeptty
+```
+
+[keeptty](https://www.colorgpt.io/keeptty) is a terminal multiplexer for coding agents, with the tmux keys you know. After a crash, every pane returns with its output and Claude Code picks up the same conversation. When an agent deletes or breaks your files, you can undo it. The code is at [colorgpt/keeptty](https://github.com/colorgpt/keeptty).
+
+## Update
+
+```bash
+brew upgrade keeptty
+keeptty upgrade
+```
+
+The second line moves your running sessions to the new version. Nothing in them stops.
+
+## Good to know
+
+- It needs macOS 11 or later, on Apple Silicon or Intel. Linux is a preview and needs glibc 2.39 (Ubuntu 24.04 or later).
+- brew installs the ready-made program from [keeptty's releases](https://github.com/colorgpt/keeptty/releases), after checking its SHA-256.
+- If you installed keeptty with its install script before, remove that copy (`rm ~/.local/bin/keeptty`), or your terminal may keep starting the old one.
+- Something doesn't work? [Tell us at colorgpt/keeptty](https://github.com/colorgpt/keeptty/issues).
