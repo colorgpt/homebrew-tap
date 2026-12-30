@@ -39,8 +39,11 @@ jobs:
           keeptty new -s brew
           keeptty json | grep '"brew"' > /dev/null
           keeptty kill-server
-      - name: brew's own checks
+      - name: The recipe's own test
+        run: brew test colorgpt/tap/keeptty
+      - name: brew's checks of the recipe
+        # They need tools that brew has no ready-made copies of for Intel Macs, and one machine is enough.
+        if: matrix.os == 'ubuntu-24.04'
         run: |
-          brew test colorgpt/tap/keeptty
           brew style colorgpt/tap
           brew audit --strict --online --formula colorgpt/tap/keeptty
