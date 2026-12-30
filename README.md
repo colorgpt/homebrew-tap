@@ -4,7 +4,7 @@
 brew install colorgpt/tap/keeptty
 ```
 
-[keeptty](https://www.colorgpt.io/keeptty) is a terminal multiplexer for coding agents, with the tmux keys you know. After a crash, every pane returns with its output and Claude Code picks up the same conversation. When an agent deletes or breaks your files, you can undo it. The code is at [colorgpt/keeptty](https://github.com/colorgpt/keeptty).
+[keeptty](https://www.colorgpt.io/keeptty) undoes what your coding agent did to your files. Run `keeptty undo on` once, restart Claude Code, and `/keeptty:undo` puts back what the last turn changed, in the terminal you already use. It's also a terminal multiplexer for coding agents, with the tmux keys you know: after a crash, every pane returns with its output and Claude Code picks up the same conversation. The code is at [colorgpt/keeptty](https://github.com/colorgpt/keeptty).
 
 ## Update
 

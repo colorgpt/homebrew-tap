@@ -5,23 +5,23 @@ class Keeptty < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/colorgpt/keeptty/releases/download/v0.4.0/keeptty-v0.4.0-aarch64-apple-darwin.tar.gz"
-      sha256 "7a663af15ea4dba6fe9979f5814c0f3425474c7f4fae96ffabe8bbce922d3aaa"
+      url "https://github.com/colorgpt/keeptty/releases/download/v0.4.1/keeptty-v0.4.1-aarch64-apple-darwin.tar.gz"
+      sha256 "9466bd2e9b4ad9a3c1144f11eb9e96b69ff1ea2854def7f706b39fbeceb5209f"
     end
     on_intel do
-      url "https://github.com/colorgpt/keeptty/releases/download/v0.4.0/keeptty-v0.4.0-x86_64-apple-darwin.tar.gz"
-      sha256 "5446aa1c599721297c77c349c6682ce49e8633e1bf2e8aa2b8ed5f5a49e46d68"
+      url "https://github.com/colorgpt/keeptty/releases/download/v0.4.1/keeptty-v0.4.1-x86_64-apple-darwin.tar.gz"
+      sha256 "3bb9849e1baa12e530e9086fbfa4ed4b95885ffa1b190f3560f8c79f5cf95c01"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/colorgpt/keeptty/releases/download/v0.4.0/keeptty-v0.4.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c171a6c80c2b31985178e44efead57af6b326798a868c090ec72b73b51cb5535"
+      url "https://github.com/colorgpt/keeptty/releases/download/v0.4.1/keeptty-v0.4.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7c7d4326807d40791b9ff22dc602d36e5fd9cf1eba1738b937c899a859fbc52c"
     end
     on_intel do
-      url "https://github.com/colorgpt/keeptty/releases/download/v0.4.0/keeptty-v0.4.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2b11927b38b401afda334ea6bef414ca7f27811a520375ac058616a234d99078"
+      url "https://github.com/colorgpt/keeptty/releases/download/v0.4.1/keeptty-v0.4.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "49225d5413bb9960b4e16988a963aa5cb17ff563becb55cc7f3b6f001e92c28c"
     end
   end
 
