@@ -17,7 +17,7 @@ The second line moves your running sessions to the new version. Nothing in them 
 
 ## Good to know
 
-- It needs macOS 11 or later, on Apple Silicon or Intel. Linux is a preview and needs glibc 2.39 (Ubuntu 24.04 or later).
+- It needs macOS 11 or later, on Apple Silicon or Intel. Linux is a preview: it needs glibc 2.34 or later on Intel and AMD (Ubuntu 22.04), and 2.39 or later on ARM (Ubuntu 24.04).
 - brew installs the ready-made program from [keeptty's releases](https://github.com/colorgpt/keeptty/releases), after checking its SHA-256.
 - If you installed keeptty with its install script before, remove that copy (`rm ~/.local/bin/keeptty`), or your terminal may keep starting the old one.
 - Something doesn't work? [Tell us at colorgpt/keeptty](https://github.com/colorgpt/keeptty/issues).
